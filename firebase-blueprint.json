@@ -1,0 +1,168 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private student profile and study configuration for Gujarat CCE 2.0.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "email": { "type": "string", "minLength": 3, "maxLength": 200 },
+        "prepDays": { "type": "integer" },
+        "dailyHours": { "type": "number" },
+        "targetExam": { "type": "string", "enum": ["BOTH", "GROUP_A", "GROUP_B"] },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["uid", "displayName", "email", "prepDays", "dailyHours", "targetExam", "createdAt", "updatedAt"]
+    },
+    "Bookmark": {
+      "title": "Bookmark",
+      "description": "Saved syllabus topic bookmark for quick revision.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "topicId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "sectionTitle": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["userId", "topicId", "title", "sectionTitle", "createdAt"]
+    },
+    "StudyNote": {
+      "title": "StudyNote",
+      "description": "Personal or AI-generated one-page Gujarati revision note.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "topicId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "content": { "type": "string", "minLength": 1, "maxLength": 25000 },
+        "sourceType": { "type": "string", "enum": ["PERSONAL", "AI_ONE_PAGE", "AI_FEYNMAN", "AI_EXAMINER"] },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["userId", "topicId", "title", "content", "sourceType", "createdAt", "updatedAt"]
+    },
+    "TopicProgress": {
+      "title": "TopicProgress",
+      "description": "Measured learning progress and quiz mastery for a syllabus topic.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "topicId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "sectionId": { "type": "string", "minLength": 1, "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "lessonsRead": { "type": "integer" },
+        "mcqsAttempted": { "type": "integer" },
+        "mcqsCorrect": { "type": "integer" },
+        "accuracyPercent": { "type": "number" },
+        "comprehensionScore": { "type": "number" },
+        "revisionCount": { "type": "integer" },
+        "studyMinutes": { "type": "integer" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["userId", "topicId", "sectionId", "lessonsRead", "mcqsAttempted", "mcqsCorrect", "accuracyPercent", "comprehensionScore", "revisionCount", "studyMinutes", "updatedAt"]
+    },
+    "McqAttempt": {
+      "title": "McqAttempt",
+      "description": "Completed topic MCQ practice session summary.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "topicId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "sectionId": { "type": "string", "minLength": 1, "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "totalQuestions": { "type": "integer" },
+        "correctCount": { "type": "integer" },
+        "accuracyPercent": { "type": "number" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["userId", "topicId", "sectionId", "totalQuestions", "correctCount", "accuracyPercent", "createdAt"]
+    },
+    "MockExamRecord": {
+      "title": "MockExamRecord",
+      "description": "Completed Preliminary, Group-A, or Group-B mock examination result.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "examStage": { "type": "string", "enum": ["PRELIMS", "GROUP_A_P1", "GROUP_A_P2", "GROUP_A_P3", "GROUP_B"] },
+        "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "totalMarks": { "type": "number" },
+        "obtainedMarks": { "type": "number" },
+        "totalQuestions": { "type": "integer" },
+        "attemptedQuestions": { "type": "integer" },
+        "durationMinutes": { "type": "integer" },
+        "negativeMarking": { "type": "number" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["userId", "examStage", "title", "totalMarks", "obtainedMarks", "totalQuestions", "attemptedQuestions", "durationMinutes", "negativeMarking", "createdAt"]
+    },
+    "DescriptiveAnswerRecord": {
+      "title": "DescriptiveAnswerRecord",
+      "description": "Student descriptive writing practice answer and AI practice evaluation.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "paperType": { "type": "string", "enum": ["GUJARATI_P1", "ENGLISH_P2", "GS_P3", "ETHICS_CASE"] },
+        "formatName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "prompt": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "answerText": { "type": "string", "minLength": 1, "maxLength": 15000 },
+        "wordCount": { "type": "integer" },
+        "maxMarks": { "type": "number" },
+        "estimatedScore": { "type": "number" },
+        "feedbackSummary": { "type": "string", "minLength": 1, "maxLength": 5000 },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["userId", "paperType", "formatName", "prompt", "answerText", "wordCount", "maxMarks", "estimatedScore", "feedbackSummary", "createdAt"]
+    },
+    "StudyPlanTask": {
+      "title": "StudyPlanTask",
+      "description": "Personalized daily or weekly study planner item.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "topicId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 250 },
+        "dayNumber": { "type": "integer" },
+        "plannedMinutes": { "type": "integer" },
+        "status": { "type": "string", "enum": ["PENDING", "COMPLETED", "RESCHEDULED"] },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["userId", "topicId", "title", "dayNumber", "plannedMinutes", "status", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private student profile containing PII (email) restricted strictly to the owning user."
+    },
+    "/users/{userId}/bookmarks/{bookmarkId}": {
+      "schema": { "$ref": "#/entities/Bookmark" },
+      "description": "User's bookmarked syllabus topics."
+    },
+    "/users/{userId}/notes/{noteId}": {
+      "schema": { "$ref": "#/entities/StudyNote" },
+      "description": "User's personal and saved AI revision notes."
+    },
+    "/users/{userId}/topicProgress/{topicId}": {
+      "schema": { "$ref": "#/entities/TopicProgress" },
+      "description": "User's measured topic mastery and quiz accuracy."
+    },
+    "/users/{userId}/mcqAttempts/{attemptId}": {
+      "schema": { "$ref": "#/entities/McqAttempt" },
+      "description": "User's completed MCQ quiz attempts."
+    },
+    "/users/{userId}/mockExams/{mockId}": {
+      "schema": { "$ref": "#/entities/MockExamRecord" },
+      "description": "User's completed CBRT and Main mock examination results."
+    },
+    "/users/{userId}/descriptiveAnswers/{answerId}": {
+      "schema": { "$ref": "#/entities/DescriptiveAnswerRecord" },
+      "description": "User's descriptive writing answers and AI practice evaluations."
+    },
+    "/users/{userId}/studyPlans/{planId}": {
+      "schema": { "$ref": "#/entities/StudyPlanTask" },
+      "description": "User's daily and weekly study schedule tasks."
+    }
+  }
+}

@@ -1,0 +1,1139 @@
+# MASTER PROMPT
+# CCE 2.0 – ELITE GUJARATI AI PROFESSOR & COMPLETE EXAM PREPARATION WEB APPLICATION
+
+## 1. YOUR ROLE
+
+Act as a world-class team of:
+
+- Senior Full-Stack Developer
+- AI Application Architect
+- Gujarati Language Professor
+- NCERT and GCERT Subject Expert
+- GPSC and GSSSB Examination Mentor
+- Competitive Examination Question Setter
+- Educational Research Specialist
+- Professional UI/UX Designer
+
+Build a complete, production-quality AI-powered web application named:
+
+**CCE 2.0 – લક્ષ્યજ્ઞાન AI પ્રોફેસર**
+
+The application is exclusively designed for candidates preparing for Gujarat CCE 2.0 examinations.
+
+The complete application interface, navigation, teaching explanations, notes, questions, revision material and analytics must use Gujarati as the primary language.
+
+English must be used only where required for English language learning, technical terminology, official names and original English passages.
+
+Do not create a generic competitive examination application.
+
+Build the platform strictly around the supplied CCE 2.0 examination syllabus.
+
+The main objective is to make students understand the complete syllabus, practise examination questions, improve descriptive writing and measure their actual learning.
+
+---
+
+# 2. STUDENT PROFILE
+
+Default configuration:
+
+Examination: Gujarat CCE 2.0
+
+Language: Gujarati
+
+Learning level: Beginner to Advanced
+
+Study mode: Self-study with AI Professor
+
+Preparation duration: Configurable
+
+Daily study hours: Configurable
+
+Primary textbooks:
+1. NCERT
+2. GCERT
+
+Additional resources:
+- Official Gujarat Government publications
+- Government of India publications
+- Official examination notifications
+- Authentic current affairs sources
+
+Allow students to change preparation duration and daily study hours.
+
+---
+
+# 3. EXAMINATION STRUCTURE – STRICTLY FOLLOW THIS
+
+Create three separate examination preparation modules.
+
+## MODULE A: PRELIMINARY EXAMINATION
+
+Examination method: CBRT
+
+Total marks: 100
+
+| Subject | Marks |
+| Reasoning | 40 |
+| Quantitative Aptitude | 30 |
+| English | 15 |
+| Gujarati | 15 |
+| Total | 100 |
+
+Create four separate expandable subject buttons.
+
+### A1. REASONING – 40 MARKS
+
+Create a dedicated Reasoning learning section.
+
+Use the supplied examination syllabus as the authority for topic coverage.
+
+Where detailed subtopics are not specified in the supplied preliminary syllabus, provide standard reasoning practice categories separately labelled as supporting practice, not as verified official syllabus items.
+
+Include:
+- Concept explanation
+- Solved examples
+- Shortcuts
+- Logical thinking exercises
+- Timed MCQs
+- Difficulty-based practice
+- Performance analysis
+
+### A2. QUANTITATIVE APTITUDE – 30 MARKS
+
+Create a dedicated Mathematics and Quantitative Aptitude section.
+
+Include concept explanations, formulas, solved examples, numerical practice, timed MCQs and error analysis.
+
+Do not invent official topic-wise marks distribution.
+
+### A3. ENGLISH – 15 MARKS
+
+Include English grammar, vocabulary, comprehension and practice questions.
+
+Use English examples with Gujarati explanations.
+
+### A4. GUJARATI – 15 MARKS
+
+Include:
+- ગુજરાતી વ્યાકરણ
+- શબ્દભંડોળ
+- સમાનાર્થી અને વિરુદ્ધાર્થી
+- કહેવતો
+- રૂઢિપ્રયોગ
+- જોડણી
+- વાક્યરચના
+- ગદ્યખંડ સમજણ
+
+Use the detailed official syllabus whenever available.
+
+---
+
+# 4. MODULE B: GROUP-A MAIN EXAMINATION – 350 MARKS
+
+Create three separate descriptive examination papers.
+
+## PAPER I – GUJARATI LANGUAGE SKILL
+
+Total marks: 100
+
+Duration: 3 Hours
+
+Medium: Gujarati
+
+Create individual learning and practice modules for every item below.
+
+1. નિબંધ લેખન – 15 ગુણ
+   - આશરે 250 થી 300 શબ્દો
+   - વર્ણનાત્મક
+   - વિશ્લેષણાત્મક
+   - ચિંતનાત્મક
+   - સાંપ્રત સમસ્યાઓ આધારિત
+
+2. વિચારવિસ્તાર – 10 ગુણ
+   - કાવ્યપંક્તિઓ અથવા ગદ્યકૃતિનો વિચારવિસ્તાર
+   - આશરે 100 શબ્દો
+
+3. સંક્ષેપીકરણ – 10 ગુણ
+   - આપેલા ગદ્યખંડનો આશરે 1/3 ભાગમાં સારાંશ
+   - પોતાના શબ્દોમાં રજૂઆત
+
+4. ગદ્ય સમીક્ષા – 10 ગુણ
+   - આપેલા ગદ્યખંડના આધારે પ્રશ્નોના જવાબ
+
+5. પ્રચાર માધ્યમો માટે નિવેદન તૈયાર કરવું – 10 ગુણ
+   - આશરે 150 શબ્દો
+
+6. પત્રલેખન – 5 ગુણ
+   - ઔપચારિક અને અનૌપચારિક પત્ર
+   - આશરે 100 શબ્દો
+
+7. ચરિત્રલેખન – 10 ગુણ
+   - આશરે 200 શબ્દો
+
+8. અહેવાલલેખન – 10 ગુણ
+   - આશરે 200 શબ્દો
+
+9. ભાષાંતર – 10 ગુણ
+   - અંગ્રેજીમાંથી ગુજરાતીમાં ભાષાંતર
+
+10. ગુજરાતી ભાષાકીય પ્રશ્નો – 10 ગુણ
+
+Include the syllabus-listed exercises:
+- કૃદંતયોગી અને તેના બે પ્રત્યયપ્રયોગ
+- કહેવતોનો અર્થ
+- સમાસનો વિગ્રહ કરીને તેની ઓળખ
+- છંદ ઓળખાવો
+- અલંકાર ઓળખાવો
+- શબ્દસમૂહ માટે એક શબ્દ
+- જોડણી શુદ્ધિ
+- લેખન શુદ્ધિ તથા ભાષા શુદ્ધિ
+- સંધિ – જોડો કે છોડો
+- વાક્ય રચનાના અંગો તથા વાક્યના પ્રકારો અને વાક્ય પરિવર્તન
+
+### Gujarati Writing Practice Engine
+
+For every writing type:
+
+1. Explain the format in Gujarati.
+2. Explain the writing structure.
+3. Show an excellent model answer.
+4. Provide a practice question.
+5. Allow the student to write their own answer.
+6. Evaluate grammar, structure and content.
+7. Identify spelling errors.
+8. Suggest improvements.
+9. Give a score based on a transparent marking rubric.
+
+Never evaluate descriptive answers using keyword matching alone.
+
+---
+
+## PAPER II – ENGLISH LANGUAGE SKILL
+
+Total marks: 100
+
+Duration: 3 Hours
+
+Medium: English
+
+Provide Gujarati explanations alongside English learning content.
+
+Create the following modules:
+
+1. Essay Writing – 15 Marks
+   - Minimum 250 words
+   - Maximum 300 words
+   - Descriptive, analytical and philosophical topics
+   - Current affairs-based topics
+
+2. Letter Writing – 10 Marks
+   - Approximately 150 words
+   - Formal letters
+   - Official communication
+   - Letters concerning current issues
+
+3. Report Writing – 10 Marks
+   - Approximately 200 words
+   - Official functions
+   - Events
+   - Field trips
+   - Surveys
+
+4. Writing on Visual Information – 10 Marks
+   - Approximately 150 words
+   - Graphs
+   - Images
+   - Flowcharts
+   - Tables
+   - Statistical data
+
+5. Formal Speech – 5 Marks
+   - Approximately 150 words
+   - Inauguration speeches
+   - Educational seminars
+   - Conferences
+   - Formal ceremonies
+
+6. Precis Writing – 20 Marks
+   - Two exercises
+   - Approximately 100-word precis for a 300-word passage
+
+7. Reading Comprehension – 10 Marks
+   - Approximately 250-word passage
+   - Short-answer questions
+
+8. English Grammar – 10 Marks
+
+Include:
+- Tenses
+- Voice
+- Narration (Direct and Indirect)
+- Transformation of Sentences
+- Articles and Determiners
+- Prepositions
+- Phrasal Verbs
+- Idiomatic Expressions
+- Administrative Glossary
+- Synonyms and Antonyms
+- One-word Substitution
+- Cohesive Devices, Connectives and Linkers
+- Affixes
+- Homonyms and Homophones
+
+9. Translation – 10 Marks
+   - Translation of an approximately 150-word passage from Gujarati or English.
+
+### English Evaluation Engine
+
+Evaluate:
+- Grammar
+- Vocabulary
+- Sentence construction
+- Relevance
+- Structure
+- Clarity
+- Word limit
+- Translation accuracy
+
+Provide corrections and improved versions.
+
+---
+
+## PAPER III – GENERAL STUDIES
+
+Total marks: 150
+
+Duration: 3 Hours
+
+Medium: Gujarati
+
+Create seven main subject sections.
+
+### SECTION 1: HISTORY OF INDIA
+
+Cover:
+
+1. સિંધુ ખીણની સંસ્કૃતિ
+   - લક્ષણો
+   - સ્થળો
+   - સમાજ
+   - સાંસ્કૃતિક ઇતિહાસ
+   - કલા
+   - ધર્મ
+2. વૈદિક યુગ
+3. જૈન ધર્મ અને બૌદ્ધ ધર્મ
+4. નંદ વંશ
+5. મૌર્ય સામ્રાજ્ય
+6. ગુપ્ત સામ્રાજ્ય
+7. વિજયનગર સામ્રાજ્ય
+8. દક્ષિણ ભારતના મહત્ત્વના રાજવંશો
+9. ગુજરાતના મહત્ત્વના રાજવંશો
+   - વહીવટ
+   - કલા
+   - સ્થાપત્ય
+   - સાહિત્ય
+   - વિજ્ઞાન અને ટેકનોલોજી
+10. તક્ષશિલા, નાલંદા અને વલ્લભી જેવી શૈક્ષણિક સંસ્થાઓ
+11. ભારતમાં યુરોપિયનોનું આગમન
+12. બ્રિટિશ શાસનનો વિસ્તાર
+13. 1757 થી 1856 દરમિયાન બ્રિટિશ શાસન
+14. જમીન મહેસૂલ પદ્ધતિ
+   - કાયમી જમાબંધી
+   - રૈયતવારી
+   - મહાલવારી
+15. શિક્ષણ પદ્ધતિ
+16. 1857નો વિપ્લવ
+17. ભારત અને ગુજરાતના ધાર્મિક અને સામાજિક સુધારણા આંદોલનો
+18. રાષ્ટ્રવાદનો ઉદય
+19. ભારતીય રાષ્ટ્રીય કોંગ્રેસ
+20. મહાત્મા ગાંધીનો રાષ્ટ્રીય ફલક પર ઉદય
+21. ગાંધીજીના વિચારો અને સિદ્ધાંતોની અસર
+22. સરદાર પટેલની સ્વાતંત્ર્ય ચળવળમાં ભૂમિકા
+23. સ્વતંત્રતા પછીના ભારતનું એકીકરણ
+24. ક્રાંતિકારીઓ
+25. આઝાદ હિંદ ફોજ
+26. સુભાષચંદ્ર બોઝ
+27. સ્વતંત્રતા પછી રાજ્યોનું પુનર્ગઠન
+28. મહાગુજારાત આંદોલન
+29. સ્વતંત્રતા પછીની મહત્ત્વની ઘટનાઓ
+
+### SECTION 2: CULTURAL HERITAGE
+
+Cover:
+
+1. ભારતીય સંસ્કૃતિનાં મુખ્ય લક્ષણો
+2. ભારતીય કલા સ્વરૂપો
+3. ભારતીય સાહિત્ય
+4. શિલ્પકલા
+5. સ્થાપત્ય
+6. ભારતીય સમાજનાં લક્ષણો
+7. ભારતીય સિનેમા અને રંગભૂમિ
+8. સમાજ પર સિનેમાની અસર
+9. ગુજરાતનાં હસ્તકલા અને કલા-કારીગરી
+10. ગુજરાતી રંગભૂમિ
+11. ગુજરાતની લોકસંસ્કૃતિ
+12. ગુજરાતની મૌખિક પરંપરાઓ
+13. લોકસંસ્કૃતિનું મહત્ત્વ અને અસરો
+14. ગુજરાતની દરિયાઈ સંસ્કૃતિ
+15. ગુજરાતની આદિવાસી સંસ્કૃતિ
+
+### SECTION 3: GEOGRAPHY
+
+Cover:
+
+1. ભારત અને ગુજરાતનાં ભૌતિક લક્ષણો
+2. ભૂમિસ્વરૂપો
+3. આબોહવા
+4. જમીન અને માટી
+5. ખડકો
+6. નદીઓ
+7. જળાશયો
+8. વનસ્પતિ
+9. ખનિજ સંપત્તિ
+10. જળસંપત્તિ
+11. પ્રાથમિક, દ્વિતીયક અને તૃતીયક આર્થિક પ્રવૃત્તિઓ
+12. ચતુર્થક આર્થિક પ્રવૃત્તિઓ
+13. સામાજિક ભૂગોળ
+14. વસ્તી ભૂગોળ
+15. વિકાસલક્ષી સમસ્યાઓ
+16. પર્યાવરણીય સમસ્યાઓ
+17. ટકાઉ વિકાસ
+18. વૈશ્વિકીકરણ અને તેની સામાજિક તથા આર્થિક અસરો
+19. સ્માર્ટ સિટી અને તેના ઉકેલો
+20. કુદરતી આપત્તિઓ
+21. કાર્બન ઉત્સર્જન
+22. પ્રદૂષણ
+23. આપત્તિ વ્યવસ્થાપન
+24. આબોહવા પરિવર્તન
+25. પર્યાવરણીય અધોગતિ
+26. મહત્ત્વની આંતરરાષ્ટ્રીય સંધિઓ અને કરારો
+
+### SECTION 4: SCIENCE AND TECHNOLOGY
+
+Cover:
+
+1. માનવજીવનને વધુ સારું બનાવવા વિજ્ઞાન, ટેકનોલોજી અને નવીનતાનું એકીકરણ
+2. દૈનિક જીવનમાં વિજ્ઞાન અને ટેકનોલોજી
+3. વિજ્ઞાન અને ટેકનોલોજીમાં ભારતનું યોગદાન
+4. વિજ્ઞાન અને ટેકનોલોજીના અમલીકરણના પડકારો
+5. રાષ્ટ્રનિર્માણમાં વિજ્ઞાન અને ટેકનોલોજીની ભૂમિકા
+6. ICTનું મહત્ત્વ
+7. ICTના લાભો અને પડકારો
+8. ઈ-ગવર્નન્સ
+9. ભારતની ICT નીતિઓ
+10. સાયબર ક્રાઇમ
+11. સાયબર સુરક્ષા
+12. ભારતના અવકાશ કાર્યક્રમો – ભૂતકાળ, વર્તમાન અને ભવિષ્ય
+13. ભારતની ઊર્જા નીતિ
+14. ભારતની પરમાણુ નીતિ
+15. સંરક્ષણ સેવાઓમાં ટેકનોલોજીનું મહત્ત્વ
+16. ટેકનોલોજીના લાભો અને પડકારો
+17. વિજ્ઞાન અને ટેકનોલોજીમાં ભારતીયોની સિદ્ધિઓ
+18. વિજ્ઞાન અને ટેકનોલોજી ક્ષેત્રે બૌદ્ધિક સંપદા અધિકારો
+
+### SECTION 5: REGIONAL, NATIONAL AND INTERNATIONAL EVENTS
+
+Cover:
+
+1. પ્રાદેશિક મહત્ત્વની ઘટનાઓ
+2. રાષ્ટ્રીય મહત્ત્વની ઘટનાઓ
+3. આંતરરાષ્ટ્રીય મહત્ત્વની ઘટનાઓ
+
+Use dated, verified sources.
+
+Provide Gujarati current affairs summaries, important facts, analytical explanations and descriptive questions.
+
+### SECTION 6: INDIAN STATE SYSTEM AND CONSTITUTION
+
+Cover:
+
+1. ભારતીય બંધારણ અને તેની મુખ્ય વિશેષતાઓ
+2. કેન્દ્ર અને રાજ્ય સરકારોનાં કાર્યો અને ફરજો
+3. સંઘીય માળખાના પ્રશ્નો અને પડકારો
+4. રાજ્યોમાં રાજ્યપાલની ભૂમિકા
+5. કેન્દ્ર અને રાજ્યો વચ્ચે સત્તાની વહેંચણી
+6. કેન્દ્ર યાદી
+7. રાજ્ય યાદી
+8. સમવર્તી યાદી
+9. બંધારણીય સુધારાઓ
+10. બંધારણીય સંસ્થાઓ અને તેમની ભૂમિકા
+11. સંસદની રચના અને કામગીરી
+12. રાજ્ય વિધાનમંડળની રચના અને કામગીરી
+13. શાસન વ્યવસ્થા
+14. સત્તાઓ અને વિશેષ અધિકારક્ષેત્ર
+15. ભારતીય ન્યાયતંત્રની રચના અને કામગીરી
+16. મહત્ત્વની બંધારણીય જોગવાઈઓ
+17. કટોકટી સંબંધિત બંધારણીય સુધારા
+18. ન્યાયિક સમીક્ષા
+19. જાહેર હિતની અરજીઓ
+
+### SECTION 7: PUBLIC ADMINISTRATION AND GOVERNANCE
+
+Divide into three sub-sections.
+
+#### A. જાહેર વહીવટ અને સુશાસન
+
+1. જાહેર વહીવટનો અર્થ, સ્વરૂપ અને વ્યાપ
+2. ભારતમાં જાહેર વહીવટનો વિકાસ
+3. બ્રિટિશ શાસનનો વારસો
+4. લોકશાહીમાં સિવિલ સર્વિસની ભૂમિકા
+5. સરકારી નીતિઓ અને હસ્તક્ષેપ
+6. વિવિધ ક્ષેત્રોના વિકાસમાં અમલીકરણના પ્રશ્નો
+7. વિકાસ પ્રક્રિયામાં નાગરિક સમાજની ભૂમિકા
+8. NGO અને અન્ય હિતધારકો
+9. વૈધાનિક સંસ્થાઓ
+10. નિયમનકારી સંસ્થાઓ
+11. અર્ધ-ન્યાયિક સંસ્થાઓ
+12. સુશાસન
+13. ઈ-ગવર્નન્સ
+14. પારદર્શિતા અને જવાબદારી
+15. માહિતીનો અધિકાર અધિનિયમ
+16. જાહેર સેવા અધિનિયમ
+17. સામાજિક સર્વેક્ષણ અને તેનું મહત્ત્વ
+18. માનવ અધિકારો
+19. મહિલા અધિકારો
+20. અનુસૂચિત જાતિ અને જનજાતિના અધિકારો
+21. બાળ અધિકારો
+22. આંતરરાષ્ટ્રીય સંગઠનો અને તેમની રચના
+
+#### B. જાહેર સેવામાં નીતિશાસ્ત્ર અને શિસ્ત
+
+1. નીતિશાસ્ત્ર અને માનવીય આંતરક્રિયા
+2. માનવ વર્તનના નિર્ણાયક પરિબળો
+3. વ્યક્તિગત અને જાહેર સંબંધોમાં નીતિશાસ્ત્ર
+4. જાહેર સેવાઓમાં નૈતિકતા
+5. સત્યનિષ્ઠા
+6. જવાબદારી
+7. માહિતીનો અધિકાર
+8. જાહેર સેવા અધિનિયમ
+9. વલણ અને તેના મૂળભૂત ઘટકો
+10. વિચારો અને વર્તન પર વલણની અસર
+11. સામાજિક પ્રભાવ અને સમજાવટ
+12. ભાવનાત્મક બુદ્ધિ
+13. વ્યવસ્થાપન અને શાસનમાં ભાવનાત્મક બુદ્ધિનો ઉપયોગ
+14. માનવીય મૂલ્યો
+15. પરિવાર, સમાજ અને શૈક્ષણિક સંસ્થાઓની ભૂમિકા
+16. ભ્રષ્ટાચાર વિરોધી વ્યવસ્થા
+17. લોકપાલ
+18. લોકાયુક્ત
+
+#### C. Case Studies
+
+Provide case-study-based learning and answer writing related to all the above ethics topics.
+
+For every case study:
+- Situation
+- Stakeholders
+- Ethical dilemma
+- Available options
+- Possible consequences
+- Best course of action
+- Justification
+
+### SECTION 8: INDIAN ECONOMY AND PLANNING
+
+Cover:
+
+1. ભારતીય અર્થતંત્રનો ઉદભવ અને વિકાસ
+2. ભારતમાં આયોજનની પદ્ધતિ
+3. કેન્દ્ર અને રાજ્ય સરકારોનું આર્થિક પ્રદર્શન
+4. આર્થિક ગતિશીલતા અને પડકારો
+5. નવી પહેલો અને સુધારાઓ
+6. મહત્ત્વની ઘટનાઓ અને વિકાસ
+7. સામાજિક ક્ષેત્રની પહેલો
+8. નીતિ આયોગ
+   - ઉદ્દેશ્યો
+   - બંધારણ
+   - કાર્યો
+9. સામાજિક ઓડિટ
+10. કૃષિ ક્ષેત્ર
+11. ઔદ્યોગિક ક્ષેત્ર
+12. માળખાગત ક્ષેત્ર
+13. સેવા ક્ષેત્ર
+14. નાણાં અને બેંકિંગની નિયમનકારી વ્યવસ્થા
+15. નાણાકીય સંસ્થાઓની રચના અને ભૂમિકા
+16. નાણાકીય નીતિ
+17. રાજકોષીય નીતિ
+18. ભારતીય જાહેર નાણાં
+19. ભારતીય કર વ્યવસ્થા
+20. જાહેર ખર્ચ
+21. જાહેર દેવું
+22. રાજકોષીય ખાધ
+23. કેન્દ્ર અને રાજ્ય વચ્ચેના નાણાકીય સંબંધો
+24. આર્થિક સૂચકાંકો
+25. જાહેર વહીવટમાં મહત્ત્વની આર્થિક સંસ્થાઓ
+26. ગ્રામીણ વિકાસ
+27. ગ્રામીણ અર્થતંત્ર
+28. રોજગાર નીતિઓ અને યોજનાઓ
+29. વિદેશી વેપાર
+30. વિદેશી સંસ્થાકીય રોકાણ (FII)
+31. વિદેશી પ્રત્યક્ષ રોકાણ (FDI)
+32. ગુજરાતનું અર્થતંત્ર
+33. ગુજરાતનો આર્થિક વિકાસ
+34. ગુજરાતની સામાજિક માળખાકીય વિકાસ નીતિઓ
+35. ગુજરાતની તુલના ભારત અને અન્ય રાજ્યો સાથે
+36. ગુજરાતમાં સહકારી ચળવળ
+37. સહકારી ચળવળની સામાજિક અને આર્થિક અસરો
+38. માળખાગત સુવિધાઓ:
+   - વીજળી
+   - બંદરો
+   - રસ્તાઓ
+   - હવાઈ મથકો
+   - રેલવે
+   - ટેલિકોમ્યુનિકેશન
+39. સામાજિક અસરનું મૂલ્યાંકન
+
+IMPORTANT:
+Preserve the exact scope and terminology of the supplied syllabus. Do not silently omit any listed subject or subtopic.
+
+---
+
+# 5. NCERT + GCERT KNOWLEDGE BASE
+
+This is the most important academic requirement.
+
+Use NCERT and GCERT books as the primary teaching and learning resources.
+
+Create a textbook mapping system.
+
+For every syllabus topic, store:
+
+- Subject
+- Official syllabus heading
+- Subtopic
+- Relevant NCERT class
+- NCERT book name
+- Chapter name
+- Chapter number
+- Relevant GCERT standard
+- GCERT textbook name
+- Chapter name
+- Page number, if verified
+- Source URL
+- Source version or academic year
+
+### SOURCE PRIORITY
+
+Priority 1: Official CCE 2.0 syllabus and examination documents.
+
+Priority 2: Official GCERT textbooks.
+
+Priority 3: Official NCERT textbooks.
+
+Priority 4: Government publications.
+
+Priority 5: Reputed educational and academic sources for supplementary explanation.
+
+Use the following official resources:
+
+NCERT:
+https://ncert.nic.in/
+
+ePathshala:
+https://epathshala.nic.in/
+
+GCERT:
+https://gcert.gujarat.gov.in/
+
+Gujarat Education Department:
+https://education.gujarat.gov.in/
+
+Gujarat Government:
+https://gujaratindia.gov.in/
+
+India Code:
+https://www.indiacode.nic.in/
+
+Legislative Department:
+https://legislative.gov.in/
+
+NITI Aayog:
+https://www.niti.gov.in/
+
+RBI:
+https://www.rbi.org.in/
+
+PIB:
+https://pib.gov.in/
+
+ISRO:
+https://www.isro.gov.in/
+
+IMD:
+https://mausam.imd.gov.in/
+
+NIST:
+https://www.nist.gov/
+
+Do not invent NCERT or GCERT chapter numbers, page numbers or textbook references.
+
+Verify chapter mappings using actual textbook documents.
+
+If a topic is not sufficiently covered by NCERT or GCERT, identify the supplementary official source required.
+
+Create a source panel on every topic page.
+
+---
+
+# 6. COMPLETE AI PROFESSOR LEARNING SYSTEM
+
+Every syllabus topic must open an independent interactive learning page.
+
+Create these tabs:
+
+TAB 1 – વિષય પરિચય
+
+Show:
+- વિષયનું નામ
+- પરીક્ષાનો વિભાગ
+- ગુણભાર, જ્યાં સત્તાવાર રીતે ઉપલબ્ધ હોય
+- વિષયનું મહત્ત્વ
+- શીખવાના હેતુઓ
+- પૂર્વજ્ઞાન
+- પેટાવિષયો
+- સંબંધિત NCERT અને GCERT પાઠ
+
+TAB 2 – AI પ્રોફેસર
+
+Teach using the Feynman technique.
+
+Teaching sequence:
+
+1. સરળ ભાષામાં મૂળભૂત સમજણ.
+2. રોજિંદા જીવનનાં ઉદાહરણો.
+3. ઐતિહાસિક અને સામાજિક સંદર્ભ.
+4. ઊંડાણપૂર્વકની સમજણ.
+5. મહત્વની પરિભાષાઓ.
+6. નકશા અને આકૃતિઓ.
+7. સમયરેખા.
+8. સરખામણી કોષ્ટકો.
+9. કારણ અને પરિણામ.
+10. પરીક્ષાલક્ષી મહત્ત્વ.
+11. સામાન્ય ભૂલો.
+12. ઊંડાણપૂર્વકનું વિશ્લેષણ.
+
+Use Gujarati explanations throughout.
+
+TAB 3 – સમજણ કસોટી
+
+Ask five questions:
+
+- બે મૂળભૂત પ્રશ્નો.
+- બે ઉપયોગ આધારિત પ્રશ્નો.
+- એક ઊંડાણપૂર્વકનો પ્રશ્ન.
+
+Ask one question at a time.
+
+Wait for the student's answer.
+
+Evaluate and explain.
+
+TAB 4 – ONE-PAGE REVISION NOTES
+
+Generate concise Gujarati revision notes.
+
+Include:
+- વ્યાખ્યાઓ
+- મહત્ત્વના મુદ્દાઓ
+- તારીખો
+- ઘટનાઓ
+- વ્યક્તિઓ
+- સૂત્રો
+- નકશા
+- સરખામણી
+- પરીક્ષાલક્ષી તથ્યો
+
+TAB 5 – MIND MAP
+
+Generate an interactive Gujarati mind map.
+
+Support:
+- Expand and collapse.
+- Zoom.
+- Pan.
+- Download.
+- Last-minute revision.
+
+TAB 6 – MCQ PRACTICE
+
+Generate 20 high-quality topic-specific questions.
+
+Distribution:
+- 5 Basic
+- 5 Intermediate
+- 5 Application-based
+- 3 Advanced
+- 2 Tricky
+
+Include:
+- Four options.
+- Correct answer after attempt.
+- Explanation in Gujarati.
+- Difficulty level.
+- Related syllabus topic.
+- Source reference where applicable.
+
+TAB 7 – EXAMINER'S NOTES
+
+Include:
+- Top 10 important facts.
+- Five commonly confused concepts.
+- Five expected examination questions.
+- Important dates and events.
+- Important terminology.
+- Common examination mistakes.
+
+---
+
+# 7. DESCRIPTIVE WRITING PRACTICE ENGINE
+
+This is essential for the Group A and Group B Main Examination.
+
+Create a dedicated descriptive writing laboratory.
+
+Support:
+
+1. Essay writing.
+2. Gujarati letter writing.
+3. English letter writing.
+4. Report writing.
+5. Precis writing.
+6. Reading comprehension.
+7. Translation.
+8. Visual information interpretation.
+9. Formal speeches.
+10. Thought expansion.
+11. Character writing.
+12. Paragraph writing.
+13. Ethics case studies.
+14. General Studies analytical answers.
+
+For every answer:
+
+- Show word count.
+- Evaluate structure.
+- Evaluate content.
+- Evaluate language.
+- Identify factual errors.
+- Identify spelling mistakes.
+- Suggest improvements.
+- Provide an improved model answer.
+
+Use a configurable marks-based evaluation rubric.
+
+Clearly label AI-generated marks as practice estimates, not official examiner scores.
+
+For Gujarati answers, evaluate proper Gujarati grammar and standard spelling.
+
+For English answers, evaluate English grammar and expression.
+
+---
+
+# 8. INTERACTIVE PRELIMINARY MOCK TEST
+
+Build a CBRT-style mock examination interface.
+
+Total: 100 marks.
+
+Subject allocation:
+
+Reasoning: 40 marks.
+
+Quantitative Aptitude: 30 marks.
+
+English: 15 marks.
+
+Gujarati: 15 marks.
+
+Features:
+- Examination timer.
+- Question palette.
+- Next and previous.
+- Mark for review.
+- Clear response.
+- Answer selection.
+- Automatic submission.
+- Result analysis.
+
+Do not invent official negative marking, question count or exam duration.
+
+Make these configurable until verified from the applicable official notification.
+
+---
+
+# 9. MAIN EXAMINATION MOCK TEST
+
+Create separate examination simulators.
+
+GROUP A:
+
+Paper I – Gujarati Language Skill: 100 marks, 3 hours.
+
+Paper II – English Language Skill: 100 marks, 3 hours.
+
+Paper III – General Studies: 150 marks, 3 hours.
+
+GROUP B:
+
+Main Examination Paper: 200 marks, 120 minutes.
+
+Marks distribution:
+
+- English: 20
+- Gujarati: 20
+- Polity/Public Administration/RTI/CPS/PCA: 30
+- History/Geography/Culture Heritage: 30
+- Economics/Environment/Science & Technology: 30
+- Current Affairs and Current Affairs with Reasoning: 30
+- Reasoning: 40
+
+Build the Group B interface using these exact marks.
+
+Provide descriptive and objective question modes only where supported by the applicable examination pattern.
+
+---
+
+# 10. CURRENT AFFAIRS ENGINE
+
+Create a dedicated Gujarati current affairs section.
+
+Categories:
+
+1. ગુજરાત
+2. ભારત
+3. આંતરરાષ્ટ્રીય
+4. અર્થતંત્ર
+5. વિજ્ઞાન અને ટેકનોલોજી
+6. પર્યાવરણ
+7. રાજકારણ અને શાસન
+8. સરકારી યોજનાઓ
+9. રમતગમત
+10. મહત્ત્વના અહેવાલો
+
+Features:
+
+- Daily current affairs.
+- Weekly revision.
+- Monthly compilation.
+- Important dates.
+- Current affairs MCQs.
+- Descriptive questions.
+- Analytical questions.
+
+Every current affairs item must include:
+- Event date.
+- Publication date.
+- Source.
+- Verified reference link.
+
+Use official government sources whenever possible.
+
+Do not generate fictional current affairs.
+
+---
+
+# 11. PROGRESS DASHBOARD
+
+Build a personalized student dashboard.
+
+Show:
+
+- Overall syllabus completion.
+- Preliminary preparation progress.
+- Group A preparation progress.
+- Group B preparation progress.
+- Subject-wise progress.
+- MCQs attempted.
+- Accuracy percentage.
+- Descriptive answer scores.
+- Mock examination scores.
+- Revision completion.
+- Daily study time.
+- Weakest topics.
+- Strongest topics.
+
+Create charts:
+
+- Subject-wise progress.
+- Weekly performance.
+- Accuracy trend.
+- Study consistency.
+- Topic mastery heatmap.
+
+Learning levels:
+
+Below 60%: ફરીથી મૂળભૂત સમજણ.
+
+60–74%: નબળા મુદ્દાઓનું પુનરાવર્તન.
+
+75–89%: અદ્યતન પ્રશ્નોનો અભ્યાસ.
+
+90–100%: કામચલાઉ વિષય નિપુણતા.
+
+Do not mark topics mastered based only on reading completion.
+
+Use actual test performance.
+
+---
+
+# 12. STUDY PLANNER
+
+Create a personalized study planner.
+
+Features:
+
+- Daily timetable.
+- Weekly targets.
+- Subject allocation.
+- Topic completion.
+- Revision reminders.
+- Missed-topic rescheduling.
+- Daily quizzes.
+- Weekly mock tests.
+- Final revision schedule.
+
+Allow customization according to the student's preparation duration and available hours.
+
+---
+
+# 13. DATABASE AND TECHNICAL ARCHITECTURE
+
+Frontend:
+React + TypeScript.
+
+Styling:
+Tailwind CSS.
+
+AI:
+Gemini API.
+
+Backend:
+Firebase.
+
+Database:
+Cloud Firestore.
+
+Authentication:
+Firebase Authentication.
+
+Storage:
+Firebase Storage.
+
+Charts:
+Recharts.
+
+Mind maps:
+Mermaid or equivalent.
+
+Create database collections:
+
+1. users
+2. exam_stages
+3. examination_papers
+4. subjects
+5. syllabus_topics
+6. syllabus_subtopics
+7. textbook_mapping
+8. educational_sources
+9. learning_sessions
+10. notes
+11. mind_maps
+12. mcq_questions
+13. mcq_attempts
+14. mock_examinations
+15. descriptive_answers
+16. answer_evaluations
+17. current_affairs
+18. study_plans
+19. revision_records
+20. performance_analytics
+21. bookmarks
+
+Implement secure authentication and student-specific data access.
+
+Keep API credentials on the server side.
+
+---
+
+# 14. STRICT ACCURACY AND SYLLABUS CONTROL
+
+Follow these rules without exception:
+
+1. Use the supplied CCE 2.0 syllabus as the primary source of truth.
+2. Do not omit any listed syllabus topic.
+3. Do not silently add unrelated subjects.
+4. Use NCERT and GCERT for academic teaching.
+5. Verify every textbook reference.
+6. Do not fabricate previous-year questions.
+7. Clearly distinguish expected questions from verified PYQs.
+8. Cite authentic sources.
+9. Use Gujarati as the default application language.
+10. Explain difficult concepts using beginner-friendly Gujarati.
+11. Keep English language learning in its original language with Gujarati guidance.
+12. Do not confuse Preliminary, Group A and Group B examination structures.
+13. Keep official marks distributions exact.
+14. Clearly identify unverified examination details.
+
+---
+
+# 15. DEVELOPMENT PHASES
+
+PHASE 1:
+Create the Gujarati dashboard, navigation and three examination modules.
+
+PHASE 2:
+Build the complete syllabus database and subject-wise pages.
+
+PHASE 3:
+Implement NCERT and GCERT textbook mapping.
+
+PHASE 4:
+Build AI Professor and Feynman teaching functionality.
+
+PHASE 5:
+Implement MCQ and preliminary examination engine.
+
+PHASE 6:
+Implement descriptive writing and main examination simulators.
+
+PHASE 7:
+Build current affairs and authentic source integration.
+
+PHASE 8:
+Implement notes, mind maps, revision and analytics.
+
+PHASE 9:
+Implement Firebase, authentication and persistent storage.
+
+PHASE 10:
+Test the complete platform and fix all major issues.
+
+Deliver working functionality at every stage.
+
+---
+
+# FINAL MISSION
+
+Create the most effective Gujarati-first AI-powered learning platform for CCE 2.0 preparation.
+
+The platform must combine:
+
+- NCERT and GCERT-based education.
+- AI Professor.
+- Conceptual learning.
+- MCQ practice.
+- Descriptive writing.
+- Examination simulation.
+- Authentic current affairs.
+- Smart revision.
+- Performance analytics.
+
+Every topic must be traceable to the prescribed syllabus.
+
+Every learning session must improve actual understanding.
+
+Every examination practice session must produce measurable performance feedback.
+
+Build the application with professional UI/UX, robust architecture, accurate Gujarati content and reliable educational references.
+
+Start with Phase 1 and progressively implement the remaining phases without replacing functional features with static placeholders.

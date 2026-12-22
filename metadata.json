@@ -1,0 +1,6 @@
+{
+  "name": "CCE 2.0 – લક્ષ્યજ્ઞાન AI પ્રોફેસર",
+  "description": "ગુજરાત CCE 2.0 પરીક્ષાની સંપૂર્ણ તૈયારી માટે NCERT/GCERT આધારિત ગુજરાતી AI પ્રોફેસર, ફેનમેન પદ્ધતિ, માઇન્ડ મેપ, MCQ, વર્ણનાત્મક લેખન અને મોક ટેસ્ટ પ્લેટફોર્મ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
